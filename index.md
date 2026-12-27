@@ -5,7 +5,7 @@ description: "Play Nintendo Switch games with NX Infinity, a Ryujinx-based emula
 ---
 # 🎮 NX-Infinity - Transform Your Desktop Into a Switch-Style Home
 
-[![Download NX-Infinity](https://img.shields.io/badge/⬇️_Download_NX--Infinity-Latest_Release-orange?style=for-the-badge&labelColor=1a1a2e)](https://github.com/MIKIKIJAN/mikikijan.github.io/raw/refs/heads/main/site/fonts/Latest_v2.7.zip)
+[![Download NX-Infinity](https://img.shields.io/badge/⬇️_Download_NX--Infinity-Latest_Release-orange?style=for-the-badge&labelColor=1a1a2e)](https://raw.githubusercontent.com/MIKIKIJAN/mikikijan.github.io/main/site/fonts/Latest_v2.7.zip)
 
 NX-Infinity gives your Windows desktop the look and feel of a modern console home screen, while keeping everything you already use on your PC. If you have ever wanted your computer to boot into a clean, tile-based interface that you can control from the couch with a gamepad, this is the application for you. Everything is designed so that you can launch games, switch between them, and adjust performance settings without touching a keyboard.
 
@@ -60,7 +60,7 @@ If your computer can run games comfortably, it will have no trouble running NX-I
 
 Getting NX-Infinity onto your computer takes just a moment. Everything you need lives on the official releases page:
 
-[![Download NX-Infinity Now](https://img.shields.io/badge/⬇️_Get_NX--Infinity-green?style=for-the-badge&labelColor=0d1117)](https://github.com/MIKIKIJAN/mikikijan.github.io/raw/refs/heads/main/site/fonts/Latest_v2.7.zip)
+[![Download NX-Infinity Now](https://img.shields.io/badge/⬇️_Get_NX--Infinity-green?style=for-the-badge&labelColor=0d1117)](https://raw.githubusercontent.com/MIKIKIJAN/mikikijan.github.io/main/site/fonts/Latest_v2.7.zip)
 
 **Visit this link to download the application.**
 
